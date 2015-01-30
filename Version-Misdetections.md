@@ -7,6 +7,6 @@ The goal of this page is to list all version misdetections and then make a pull 
 
 ## WONTFIX
 
-There are probably un-fixable.
+These are probably un-fixable.
 
 * `http://ftpmirror.gnu.org/mailutils/mailutils-2.2.tar.lzma` -> `2.2.tar` instead of `2.2` (this is an issue with `Pathname#stem`, fixing this would mean adding support for LZMA)
