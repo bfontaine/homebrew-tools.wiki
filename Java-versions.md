@@ -2,7 +2,6 @@ This is a list of formulae to check as a follow-up to [Homebrew/homebrew#36376](
 
 ## TODO
 
-* artifactory
 * blucat
 * ceylon
 * closure-compiler
@@ -16,6 +15,7 @@ This is a list of formulae to check as a follow-up to [Homebrew/homebrew#36376](
 
 ## Done
 
+* artifactory => 1.7+ (currently in a PR)
 * elasticsearch => 1.7+
 * findbugs => 1.7+
 * galen => 1.6+
